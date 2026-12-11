@@ -35,7 +35,7 @@ I enjoy working on personal projects, experimenting with new ideas, and building
 
 ## 🛠️ Tech Stack
 
-**Languages:** C++, Python, HTML, CSS
+**Languages:** C++, Python, HTML, CSS, JavaScript
 
 **Tools:** Git, GitHub, Visual Studio Code
 
