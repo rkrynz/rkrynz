@@ -24,7 +24,7 @@ I'm always interested in learning new skills, collaborating with others, and exp
 
 ## 📬 Connect With Me
 
-- LinkedIn: linkedin.com/in/richeythai
+- [LinkedIn](https://www.linkedin.com/in/richeythai/)
 - Email: richeythai.dev@gmail.com
 
 <div align="center">
