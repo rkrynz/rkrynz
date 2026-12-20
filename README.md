@@ -1,6 +1,6 @@
 # Hey, I'm Richey! 👋
 
-I'm a first-year Computer Science student at UC Riverside. I enjoy building practical projects, experimenting with technology, and learning how systems work.
+I'm a first-year Computer Science student at UC Riverside with a broad interest in technology, from software engineering and cybersecurity to servers, automation, and robotics. I enjoy experimenting with different technologies, building practical tools, and learning how systems work.
 
 ## ⚡ Interests
 
@@ -12,7 +12,9 @@ I'm a first-year Computer Science student at UC Riverside. I enjoy building prac
 
 ## 🌱 Currently
 
-Strengthening my programming fundamentals, building personal projects, and exploring different areas of computer science.
+I'm currently focused on strengthening my programming fundamentals while gaining hands-on experience with software development, networking, and other areas of technology.
+
+I'm always interested in learning new skills, collaborating with others, and exploring different fields as I discover what I enjoy most.
 
 ## 🛠️ Tech Stack
 
